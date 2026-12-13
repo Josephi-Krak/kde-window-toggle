@@ -6,7 +6,7 @@ One key press to show or hide an app on KDE Plasma 6 (Wayland):
 - App already in front → minimize it
 - App not running → start it
 
-I wrote these myself to jump to Discord (`Meta+D`) and YouTube Music (`Meta+Y`) while gaming, without alt-tabbing.
+I wrote these myself to jump to Discord (`Meta+D`) and YouTube Music (`Meta+Y`) without alt-tabbing.
 
 ## How it works
 
